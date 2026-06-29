@@ -51,3 +51,30 @@ Clone or copy this repository into your Codex skills folder:
 
 ```bash
 ~/.codex/skills/douyin-cover-replica
+
+Recommended install command:
+
+```bash
+git clone https://github.com/nick1522zj/douyin-cover-replica.git ~/.codex/skills/douyin-cover-replica
+```
+
+Expected structure:
+
+```text
+douyin-cover-replica/
+├── SKILL.md
+└── agents/
+    └── openai.yaml
+```
+
+## Usage
+
+Example prompt:
+
+```text
+Use $douyin-cover-replica to recreate this Douyin cover style with this new portrait and title.
+```
+
+## Repository
+
+https://github.com/nick1522zj/douyin-cover-replica
