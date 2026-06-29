@@ -1,0 +1,7 @@
+interface:
+  display_name: "抖音封面复刻"
+  short_description: "按参考图逐步确认并复刻爆款封面"
+  brand_color: "#6D28D9"
+  default_prompt: "Use $douyin-cover-replica to复刻一张抖音封面：先分析参考图风格，再逐步确认人物底图、标题拆法和输出位置。"
+policy:
+  allow_implicit_invocation: true
